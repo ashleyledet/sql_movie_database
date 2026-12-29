@@ -1,6 +1,4 @@
 
-GitHub README - Movie Database (copy and paste)
-100%
 # SQL Assignment: Movie Database
 
 SQL lab by Ashley Ledet, Pivot Technology School, November 2026.
